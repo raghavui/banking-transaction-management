@@ -1,0 +1,12 @@
+# Local configuration and credentials
+.env
+.env.*
+*.publish.xml
+*.sqluser
+*.bacpac
+*.bak
+*.mdf
+*.ldf
+.vs/
+Thumbs.db
+.DS_Store
